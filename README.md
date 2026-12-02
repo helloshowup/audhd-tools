@@ -16,7 +16,7 @@ My working copies connect to private databases, calendars, and message threads. 
 |---|---|---|
 | [`spoon-ledger/`](spoon-ledger/) | Daily energy capacity and medication check-ins (`localStorage`) | Open `spoon-ledger/index.html` in a browser (or serve locally) |
 | [`five-days/`](five-days/) | Five-day horizon planner grouped by concrete hand actions (`localStorage`) | Open `five-days/index.html` in a browser (or serve locally) |
-| [`goal-rings/`](goal-rings/) | Concentric 3-ring goal and priority map (`localStorage`) | Open `goal-rings/index.html` in a browser (or serve locally) |
+| [`goal-rings/`](goal-rings/) | Concentric 3-ring goal map: break a goal down until its unknowns are named (`localStorage`) | Open `goal-rings/index.html` in a browser (or serve locally) |
 | [`muscle-lookup/`](muscle-lookup/) | Tap-a-muscle strength exercise manual with zero streaks (`localStorage`) | Serve `muscle-lookup/` over HTTP (`npx serve muscle-lookup` or `python3 -m http.server`) |
 | [`the-randlord/`](the-randlord/) | Zero-based envelope budget for irregular income (demo ledger) | `cd the-randlord && npm install && npm run dev` |
 
