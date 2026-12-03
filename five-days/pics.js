@@ -50,6 +50,26 @@ function ndPics(N){
       return N.place(6,10,1.6,function(){return N.parts.laptop(0,24,{lit:true})});
     })}
   };
-  return {rail:rail,who:who};
+  /* Bespoke Seen-card wallpaper tile (240x240, transparent ground): 9 playful flat-elevation motifs
+     drawn directly with NDI.parts so it overlays cleanly over any card wash (White, Rose, Green, Navy, Off-white). */
+  function seenPattern(){
+    N.use('light');
+    var body=''
+      +N.place(18,22,1.15,function(){return N.parts.mug(0,0)})
+      +N.place(94,18,0.62,function(){return N.parts.headphones(0,0)})
+      +N.place(184,12,0.74,function(){return N.parts.plant(0,62)})
+      +N.place(44,102,0.68,function(){return N.parts.controller(0,0)})
+      +N.place(124,96,0.56,function(){return N.parts.dog(0,44)})
+      +N.place(202,94,0.68,function(){return N.parts.book(0,0)})
+      +'<g transform="rotate(-16 34 202)">'+N.place(22,168,0.54,function(){return N.parts.guitar(0,90)})+'</g>'
+      +'<g transform="rotate(-10 120 198)">'+N.place(100,192,0.78,function(){return N.parts.pencil(0,0)})+'</g>'
+      +N.place(174,176,0.74,function(){return N.parts.kettle(0,0)})
+      +N.star(80,74,6)+N.star(166,154,5.5);
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" aria-hidden="true"><g opacity="0.16">'+body+'</g></svg>';
+  }
+  function seenPatternUri(){
+    return 'url("data:image/svg+xml,'+encodeURIComponent(seenPattern())+'")';
+  }
+  return {rail:rail,who:who,seenPattern:seenPattern,seenPatternUri:seenPatternUri};
 }
 if(typeof module!=='undefined') module.exports=ndPics;

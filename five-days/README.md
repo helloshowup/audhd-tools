@@ -16,4 +16,4 @@ Then visit `http://localhost:8000/five-days/`.
 
 My working copy reads and writes tasks in Neon Postgres and Google Calendar. This public folder swaps `fd-bridge.js` for a pure browser `localStorage` store pre-seeded with fictional sample tasks dated relative to today.
 
-Last synced: November 2026
+Last synced: December 2026
